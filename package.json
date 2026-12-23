@@ -1,0 +1,14 @@
+{
+  "name": "xep-mau",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Xếp Màu - game xếp ô màu",
+  "dependencies": {
+    "@capacitor/android": "8.7.2",
+    "@capacitor/core": "8.7.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "8.7.2"
+  }
+}

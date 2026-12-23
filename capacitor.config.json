@@ -1,0 +1,8 @@
+{
+  "appId": "com.nguyenanhthao.xepmau",
+  "appName": "Xếp Màu",
+  "webDir": "www",
+  "backgroundColor": "#090c1a",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
